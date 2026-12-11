@@ -18,7 +18,7 @@
     "@raviqqe/tsconfig": "^3.0.5",
     "@rslib/core": "^1.1.1",
     "@types/node": "^26.6.11",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.2",
     "typescript": "^7.0.2"
   },
   "engines": {
