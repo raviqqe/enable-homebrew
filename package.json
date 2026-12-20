@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "rslib",
-    "lint": "biome ci",
+    "lint": "biome ci --error-on-warnings",
     "test": "tsc"
   },
   "dependencies": {
