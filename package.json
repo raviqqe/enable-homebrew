@@ -19,7 +19,7 @@
     "@rslib/core": "^1.1.2",
     "@types/node": "^26.6.12",
     "semantic-release": "^26.0.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": "^26.15.1"
